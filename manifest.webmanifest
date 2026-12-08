@@ -1,0 +1,16 @@
+{
+  "name": "Dime. Diamond.",
+  "short_name": "Dime. Diamond.",
+  "description": "Rate profiles with a single tap and see how others see you.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#143C8C",
+  "theme_color": "#143C8C",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

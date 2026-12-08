@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Dime. Diamond.</title>
+    <meta name="description" content="Rate profiles with a single tap and see how others see you. For adults 18 and over." />
+    <meta name="theme-color" content="#143C8C" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="/icon-192.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Dime. Diamond." />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <style id="expo-reset">
+      html, body { height: 100%; background: #143C8C; }
+      body { overflow: hidden; margin: 0; }
+      #root { display: flex; height: 100%; flex: 1; }
+    </style>
+    <script>
+      // Keep Chrome's "install" offer so the welcome screen can show an Install button.
+      window.addEventListener('beforeinstallprompt', function (e) {
+        e.preventDefault();
+        window.__installPrompt = e;
+        window.dispatchEvent(new Event('installready'));
+      });
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });
+      }
+    </script>
+  <meta name="theme-color" content="#143C8C">
+<link rel="icon" href="/favicon.ico"/></head>
+  <body>
+    <noscript>Please turn on JavaScript to use Dime. Diamond.</noscript>
+    <div id="root"></div>
+  <script src="/_expo/static/js/web/index-bb234929930f1298d80256e813ebdeb3.js" defer></script>
+</body>
+</html>
